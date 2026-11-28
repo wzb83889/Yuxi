@@ -9,28 +9,28 @@
   --color-text-inverse: #ffffff;
   --shadow-popover: 0 6px 20px rgba(0, 0, 0, 0.1), 0 1px 4px rgba(0, 0, 0, 0.06);
 
-  --main-1000: #01151f;
-  --main-900: #023944;
-  --main-800: #035065;
-  --main-700: #046a82;
-  --main-600: #24839a;
-  --main-500: #3996ae;
-  --main-400: #5faec2;
-  --main-300: #82c3d6;
-  --main-200: #a3d8e8;
-  --main-100: #c4eaf5;
-  --main-50: #e1f6fb;
-  --main-40: #eaf3f5;
-  --main-30: #f7fbfd;
-  --main-20: #f6f9fa;
-  --main-10: #fafcfd;
-  --main-5: #fcfefe;
-  --main-1: #fefefe;
+  --main-1000: #00101f;
+  --main-900: #00203d;
+  --main-800: #003361;
+  --main-700: #0065c0;
+  --main-600: #1078d5;
+  --main-500: #2487e0;
+  --main-400: #4d98db;
+  --main-300: #7aaddc;
+  --main-200: #a6c6e3;
+  --main-100: #cadcec;
+  --main-50: #e0ebf5;
+  --main-40: #edf3f7;
+  --main-30: #f8fafc;
+  --main-20: #fafbfc;
+  --main-10: #fcfcfd;
+  --main-5: #fefefe;
+  --main-1: #fefeff;
   --main-0: #ffffff;
 
   /* 保留原有的 main 变量 */
   --main-color: var(--main-700);
-  --main-bright: #0188a6;
+  --main-bright: #006bcc;
 
   /* 辅助色：暖金色系，基准 --second-500 #c9983c，刻度与 --main-* 对齐 */
   --second-1000: #2e2108;

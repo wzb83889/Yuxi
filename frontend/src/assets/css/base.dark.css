@@ -3,28 +3,28 @@
   --shadow-popover: none;
   --color-on-primary: var(--gray-0);
 
-  --main-1000: #e1f6fb;
-  --main-900: #c4eaf5;
-  --main-800: #a3d8e8;
-  --main-700: #82c3d6;
-  --main-600: #5faec2;
-  --main-500: #4a9fb8;
-  --main-400: #3996ae;
-  --main-300: #24839a;
-  --main-200: #046a82;
-  --main-100: #035065;
-  --main-50: #023944;
-  --main-40: #01151f;
-  --main-30: #010d14;
-  --main-20: #010a0f;
-  --main-10: #00070a;
-  --main-5: #000405;
-  --main-1: #000102;
+  --main-1000: #cfe5f7;
+  --main-900: #a5cdf0;
+  --main-800: #7ab4e8;
+  --main-700: #4f9bdf;
+  --main-600: #2683d4;
+  --main-500: #0065c0;
+  --main-400: #0057a6;
+  --main-300: #004a8c;
+  --main-200: #003c72;
+  --main-100: #002f59;
+  --main-50: #00213f;
+  --main-40: #001a33;
+  --main-30: #001426;
+  --main-20: #000f1c;
+  --main-10: #000a13;
+  --main-5: #000509;
+  --main-1: #000203;
   --main-0: #000000;
 
   /* 保留原有的 main 变量 */
-  --main-color: #4a9fb8;
-  --main-bright: #5faec2;
+  --main-color: #4f9bdf;
+  --main-bright: #7ab4e8;
 
   /* 辅助色：暖金色系，深色模式反转刻度，与 --main-* 对齐 */
   --second-1000: #faf3e2;

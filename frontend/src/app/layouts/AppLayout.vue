@@ -145,7 +145,7 @@ const sessionRouteCache = createSessionRouteCache(router)
 onUnmounted(sessionRouteCache.dispose)
 
 const activeJobCount = computed(() => activeCountRef.value || 0)
-const productName = computed(() => infoStore.branding.name || 'Yuxi')
+const productName = computed(() => infoStore.branding.name || '数智绿建AI+知识库')
 
 // 下面是导航菜单部分，添加智能体项
 const mainList = computed(() => {

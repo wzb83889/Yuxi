@@ -70,7 +70,10 @@ def test_serialize_system_config_includes_field_metadata():
 @pytest.mark.asyncio
 async def test_brand_info_uses_packaged_template_outside_project_directory(monkeypatch, tmp_path):
     """品牌模板从包内读取，不依赖 API 进程的工作目录。"""
-    monkeypatch.delenv("YUXI_BRAND_FILE_PATH", raising=False)
+    # 部署方可能放置 info.local.yaml，测试显式指向模板以保持对包内模板的验证。
+    monkeypatch.setenv(
+        "YUXI_BRAND_FILE_PATH", str(system_router.BRAND_STATIC_DIR / "info.template.yaml")
+    )
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(system_router, "get_version", lambda: "0.7.3")
 

@@ -18,7 +18,7 @@ async page => {
   const screenshotMenu = async mode => {
     const menu = page.locator('.ant-dropdown-menu:visible')
     const box = await menu.boundingBox()
-    const docs = await menu.getByRole('menuitem', { name: '文档中心' }).boundingBox()
+    const docs = await menu.locator('.ant-dropdown-menu-item').first().boundingBox()
     // 截取操作区，排除真实账户姓名与 ID。
     await page.screenshot({ path: `/tmp/yuxi-theme-${mode}.png`, animations: 'disabled',
       clip: { x: box.x, y: docs.y, width: box.width, height: box.y + box.height - docs.y } })
